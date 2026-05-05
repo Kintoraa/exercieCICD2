@@ -1,0 +1,41 @@
+{
+  "name": "exerciecicd2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "jest": "jest",
+    "lint": "eslint src/ __tests__/",
+    "lint:fix": "eslint src/ __tests__/ --fix",
+    "build": "echo 'Build successful'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kintoraa/exercieCICD2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kintoraa/exercieCICD2/issues"
+  },
+  "homepage": "https://github.com/Kintoraa/exercieCICD2#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.3.0",
+    "globals": "^17.6.0",
+    "jest": "^30.3.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/**/*.spec.js"
+    ],
+    "testMatch": [
+      "**/__tests__/**/*.spec.js"
+    ]
+  }
+}
